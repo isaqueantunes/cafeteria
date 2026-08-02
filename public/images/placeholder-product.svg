@@ -1,0 +1,12 @@
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="300" fill="#f3ebe4"/>
+  <path d="M160 110C160 97.85 170.85 88 183 88H217C229.15 88 240 97.85 240 110V130H160V110Z" fill="#e6d5c8"/>
+  <path d="M240 130H160L155 180H245L240 130Z" fill="#d4bb9c"/>
+  <path d="M175 180L180 220H220L225 180H175Z" fill="#c19d73"/>
+  <ellipse cx="200" cy="225" rx="30" ry="8" fill="#a67c52"/>
+  <rect x="150" y="90" width="5" height="100" fill="#e6d5c8"/>
+  <rect x="245" y="90" width="5" height="100" fill="#e6d5c8"/>
+  <rect x="147" y="88" width="106" height="8" rx="4" fill="#d4bb9c"/>
+  <circle cx="200" cy="120" r="8" fill="#c19d73"/>
+  <text x="200" y="270" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#a67c52">Produto</text>
+</svg>
